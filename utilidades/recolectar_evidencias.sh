@@ -23,8 +23,9 @@ prueba() {   # prueba ID DESCRIPCIÓN COMANDO...
         echo "\$ $*"
         echo
         bash -c "$*" 2>&1
+        local rc=$?
         echo
-        echo "### código de salida: $?"
+        echo "### código de salida: $rc"
     } > "$f"
     printf '%-6s %-55s -> %s\n' "$id" "$desc" "$(tail -n 1 "$f" | awk '{print $NF}')"
 }
