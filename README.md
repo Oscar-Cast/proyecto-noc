@@ -7,8 +7,8 @@ coordinan todo desde un orquestador con logging centralizado.
 
 | Integrantes | |
 |---|---|
-| Integrante 1 | _Nombre – matrícula_ |
-| Integrante 2 | _Nombre – matrícula_ |
+| Oscar Alberto Castillo Dorantes | zS24013043 |
+| Fatima Pardiñas Ordoñez | zS24013050 |
 
 ---
 
