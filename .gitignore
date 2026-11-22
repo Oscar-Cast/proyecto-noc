@@ -1,0 +1,8 @@
+# Datos generados en tiempo de ejecución (no son código fuente)
+respaldos/
+reportes/
+logs/
+alertas.log
+operaciones.log
+auditoria.log
+.known_hosts
