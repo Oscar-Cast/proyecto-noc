@@ -129,6 +129,14 @@ asegurar_contenedor() {
     local nombre="$1"; shift
     local estado
     if estado="$($RUNTIME container inspect -f '{{.State.Running}}' "$nombre" 2>/dev/null)"; then
+        # Un Bastion con el mismo nombre pero de otra práctica (otro usuario) no
+        # sirve: se avisa en lugar de reutilizarlo en silencio
+        if [[ "$nombre" == "servidor-ssh" ]] && ! $RUNTIME container inspect \
+               -f '{{range .Config.Env}}{{println .}}{{end}}' "$nombre" | grep -qx "USER_NAME=${BASTION_USUARIO}"; then
+            registrar err "Ya existe un contenedor '$nombre' de otra práctica (su usuario no es '$BASTION_USUARIO')."
+            registrar err "Renómbralo y vuelve a ejecutar:  $RUNTIME stop $nombre && $RUNTIME rename $nombre ${nombre}-anterior"
+            return 1
+        fi
         if [[ "$estado" == "true" ]]; then
             registrar info "Contenedor $nombre ya está en ejecución (sin cambios)"
         else
@@ -258,7 +266,20 @@ configurar_claves_ssh() {
                      -o StrictHostKeyChecking=accept-new
                      "${BASTION_USUARIO}@${BASTION_HOST}")
     if command -v sshpass >/dev/null; then
-        SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" >/dev/null 2>&1
+        # sshd del Bastion responde antes de que su init termine de crear el
+        # usuario y su contraseña: se reintenta durante ~60 s
+        local intento
+        for intento in $(seq 1 20); do
+            if SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" >/dev/null 2>&1; then
+                registrar info "ssh-copy-id completado (intento $intento)"
+                break
+            fi
+            if (( intento == 20 )); then
+                registrar err "ssh-copy-id falló 20 veces (¿usuario/contraseña del Bastion distintos a config/noc.conf?)"
+                return 1
+            fi
+            sleep 3
+        done
     elif [[ -t 0 ]]; then
         echo ">>> Escribe la contraseña del Bastion cuando se solicite (está en config/noc.conf: BASTION_PASSWORD)"
         ssh-copy-id "${copy_args[@]}"
