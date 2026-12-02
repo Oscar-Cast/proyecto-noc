@@ -55,7 +55,8 @@ proyecto_final/
 ├── utilidades/
 │   ├── generar_trafico.sh    # tráfico de prueba (404, fuerza bruta, /admin, ataques)
 │   ├── limpiar_entorno.sh    # borra contenedores (y con --todo, red y volúmenes)
-│   └── recolectar_evidencias.sh # ejecuta las pruebas P01–P21 y guarda las salidas
+│   ├── recolectar_evidencias.sh # ejecuta las pruebas P01–P21 y guarda las salidas
+│   └── preparar_video.sh     # deja la VM lista para grabar el video desde cero
 ├── datos_ejemplo/access.log  # log de ejemplo para probar el análisis sin contenedores
 ├── PRUEBAS.md                # reporte de pruebas (plantilla + evidencias)
 └── GUION_VIDEO.md            # guion sugerido para el video de 5–8 min
