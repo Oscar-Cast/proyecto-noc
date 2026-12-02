@@ -1,0 +1,29 @@
+### P13 - Auditoría de todos los usuarios
+### 2026-11-22 12:48:15 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./auditoria_seguridad.sh
+
+======================================================================
+ AUDITORÍA DE SEGURIDAD - coa-hv01 - 2026-11-22 12:48:17
+ Alcance: todos los usuarios (46)   |   Volumen de archivos revisado: sí
+======================================================================
+USUARIOS AUDITADOS: 46  (root: 1, sistema: 41, regular: 4)
+Usuarios con alguna anomalía: 14
+
+ANOMALÍAS POR TIPO
+  grupos_secundarios_vacios    2
+  home_inexistente             12
+
+DETALLE (root y regulares con anomalías)
+  USUARIO            UID    TIPO     ANOMALÍAS
+  ana_test           1001   regular  grupos_secundarios_vacios
+  oscar_prueba       1002   regular  grupos_secundarios_vacios
+
+ARCHIVOS / DIRECTORIOS CON PERMISOS 777
+  [host] -rwxrwxrwx /home/cosa/cosa.txt (cosa)
+  [volumen_archivos] -rwxrwxrwx /config/archivos/contratos/contrato_2026.txt (noc)
+
+CSV usuarios : /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124815.csv
+CSV permisos : /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124815.csv
+======================================================================
+
+### código de salida: 0

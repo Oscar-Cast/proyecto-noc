@@ -1,0 +1,30 @@
+### P09 - Monitoreo con alertas forzadas
+### 2026-11-22 12:48:11 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./monitoreo.sh -d 1 -m 1 -c 0; tail -n 3 $HOME/proyecto_final/alertas.log
+
+===============================================================
+ REPORTE DE MONITOREO - coa-hv01 - 2026-11-22 12:48:12
+===============================================================
+ Recurso    Valor                              Umbral
+ CPU        8.9% (4 CPUs)                      -
+ Carga      0.38 / 0.20 / 0.19                 > 0
+ Memoria    1439/5020 MiB (28.7%)              > 1%
+ Disco /    11G/19G (60%, libre 7.1G)          > 1%
+---------------------------------------------------------------
+ ESTADO: ALERTA
+   - DISCO 60% > 1%
+   - MEMORIA 28.7% > 1%
+   - CARGA 0.38 > 0
+---------------------------------------------------------------
+ Top 5 procesos por CPU (ps -eo):
+       PID USER     COMMAND         %CPU %MEM
+      9773 root     docker-proxy     8.8  0.1
+      4182 root     containerd-shim  5.2  0.4
+      2365 cosa     gnome-shell      1.9  8.2
+      9790 root     containerd-shim  1.4  0.4
+      9813 root     nginx            1.3  0.1
+2026-11-22 12:48:12 | coa-hv01 | ALERTA | DISCO 60% > 1%
+2026-11-22 12:48:12 | coa-hv01 | ALERTA | MEMORIA 28.7% > 1%
+2026-11-22 12:48:12 | coa-hv01 | ALERTA | CARGA 0.38 > 0
+
+### código de salida: 0

@@ -1,0 +1,6 @@
+### P15 - Auditoría de usuario inexistente
+### 2026-11-22 12:48:18 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./auditoria_seguridad.sh usuario_fantasma
+
+
+### código de salida: 1

@@ -1,0 +1,17 @@
+### P06 - Acceso al Bastion sin contraseña
+### 2026-11-22 12:48:07 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ssh -i ~/.ssh/noc_bastion -p 2222 -o BatchMode=yes -o UserKnownHostsFile=$HOME/proyecto_final/.known_hosts noc@localhost 'hostname; ls /config/web /config/archivos'
+
+servidor-ssh
+/config/archivos:
+LEEME.txt
+clientes
+contratos
+
+/config/web:
+50x.html
+conf
+index.html
+logs
+
+### código de salida: 0

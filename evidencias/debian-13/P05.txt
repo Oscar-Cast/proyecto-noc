@@ -1,0 +1,13 @@
+### P05 - Recursos creados
+### 2026-11-22 12:48:07 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ docker ps --filter name=servidor- ; docker network ls | grep red-segura; docker volume ls | grep volumen_
+
+CONTAINER ID   IMAGE                               COMMAND                  CREATED          STATUS                  PORTS                                       NAMES
+ac7f729ff11d   nginx:alpine                        "/docker-entrypoint.…"   11 minutes ago   Up Less than a second   0.0.0.0:8080->80/tcp, :::8080->80/tcp       servidor-web
+448a90147100   linuxserver/openssh-server:latest   "/init"                  11 minutes ago   Up 11 minutes           0.0.0.0:2222->2222/tcp, :::2222->2222/tcp   servidor-ssh
+a96fc6aea61f   alpine:latest                       "sh -c 'apk add --no…"   19 minutes ago   Up 19 minutes           0.0.0.0:2223->22/tcp, :::2223->22/tcp       servidor-archivos
+ceaee82d3296   red-segura   bridge    local
+local     volumen_archivos
+local     volumen_web
+
+### código de salida: 0

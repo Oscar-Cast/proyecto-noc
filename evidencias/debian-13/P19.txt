@@ -1,0 +1,30 @@
+### P19 - Orquestador opción inválida
+### 2026-11-22 12:48:22 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./orquestador.sh -z
+
+Opción inválida: -z
+orquestador.sh - Orquestador principal del NOC automatizado
+
+Uso: ./orquestador.sh [opciones]
+  -m          Monitoreo de CPU, memoria y disco      (monitoreo.sh)
+  -l          Análisis de logs del servidor web      (analisis_logs.sh)
+  -r          Respaldo versionado con Git            (respaldo_versionado.sh)
+  -a          Auditoría de seguridad; sin -u audita a todos (auditoria_seguridad.sh)
+  -u usuario  Usuario a auditar con -a (opcional)
+  -t          Todas las operaciones (m, l, r, a) en ese orden
+  -c          Instala en el crontab del usuario las tareas programadas
+  -h          Muestra esta ayuda
+
+Ejemplos:
+  ./orquestador.sh -t
+  ./orquestador.sh -m -l
+  ./orquestador.sh -a -u alumno
+
+Crontab sugerido (lo instala -c):
+  */15 * * * * <ruta>/orquestador.sh -m >/dev/null 2>&1
+  0 * * * *    <ruta>/orquestador.sh -l >/dev/null 2>&1
+  30 2 * * *   <ruta>/orquestador.sh -t >/dev/null 2>&1
+
+Salida: 0 = todas las operaciones exitosas, 1 = alguna operación falló
+
+### código de salida: 1

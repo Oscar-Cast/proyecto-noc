@@ -1,0 +1,47 @@
+### P21 - Bitácoras comunes
+### 2026-11-22 12:48:22 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ tail -n 25 $HOME/proyecto_final/auditoria.log; echo; cat $HOME/proyecto_final/operaciones.log | tail -n 15
+
+2026-11-22 12:48:19 | respaldo_versionado | Paso 1: Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+2026-11-22 12:48:19 | respaldo_versionado | Paso 2: Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124819) con 5 archivos y sus sha256
+2026-11-22 12:48:19 | respaldo_versionado | Paso 3: Archivos copiados al host local con scp (36K)
+2026-11-22 12:48:20 | respaldo_versionado | Paso 4: Integridad de la transferencia verificada: sha256 local == sha256 remoto
+2026-11-22 12:48:20 | respaldo_versionado | Paso 5: Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+2026-11-22 12:48:20 | respaldo_versionado | Paso 6: diff -rq: sin cambios respecto al respaldo anterior (o primer respaldo)
+2026-11-22 12:48:20 | respaldo_versionado | Paso 7: Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+2026-11-22 12:48:20 | respaldo_versionado | Paso 8: Commit ae9fd52 registrado ('Respaldo 2026-11-22 12:48:20') con etiqueta respaldo-20261122124819
+2026-11-22 12:48:20 | respaldo_versionado | Paso 9: Respaldo finalizado correctamente
+2026-11-22 12:48:20 | respaldo_versionado | Fin del respaldo versionado
+2026-11-22 12:48:20 | orquestador | FIN de respaldo: OK (1s)
+2026-11-22 12:48:20 | orquestador | INICIO de auditoria_seguridad (/home/cosa/proyecto_final/auditoria_seguridad.sh )
+2026-11-22 12:48:20 | auditoria_seguridad | Inicio de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:20 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:48:21 | auditoria_seguridad | Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+2026-11-22 12:48:21 | auditoria_seguridad | Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+2026-11-22 12:48:22 | auditoria_seguridad | Volumen de archivos revisado vía Bastion (/config/archivos)
+2026-11-22 12:48:22 | auditoria_seguridad | Se encontraron 2 elementos con permisos 777
+2026-11-22 12:48:22 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_124820.txt
+2026-11-22 12:48:22 | auditoria_seguridad | Fin de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:22 | orquestador | FIN de auditoria_seguridad: OK (2s)
+2026-11-22 12:48:22 | orquestador | ===== Orquestador terminó correctamente =====
+2026-11-22 12:48:22 | orquestador | ===== Orquestador iniciado (opciones: m=1 l=0 r=0 a=0 c=0) =====
+2026-11-22 12:48:22 | orquestador | monitoreo: /home/cosa/proyecto_final/monitoreo.sh no es ejecutable (chmod +x)
+2026-11-22 12:48:22 | orquestador | ===== Orquestador terminó con fallos: monitoreo =====
+
+2026-11-22 12:30:15 | monitoreo            | ERROR  | script sin permiso de ejecución
+2026-11-22 12:30:15 | orquestador          | FIN    | FALLO en: monitoreo
+2026-11-22 12:48:18 | orquestador          | INICIO | pid 11514 usuario cosa
+2026-11-22 12:48:18 | monitoreo            | INICIO | /home/cosa/proyecto_final/monitoreo.sh 
+2026-11-22 12:48:18 | monitoreo            | FIN    | OK en 0s
+2026-11-22 12:48:18 | analisis_logs        | INICIO | /home/cosa/proyecto_final/analisis_logs.sh 
+2026-11-22 12:48:19 | analisis_logs        | FIN    | OK en 1s
+2026-11-22 12:48:19 | respaldo             | INICIO | /home/cosa/proyecto_final/respaldo_versionado.sh 
+2026-11-22 12:48:20 | respaldo             | FIN    | OK en 1s
+2026-11-22 12:48:20 | auditoria_seguridad  | INICIO | /home/cosa/proyecto_final/auditoria_seguridad.sh 
+2026-11-22 12:48:22 | auditoria_seguridad  | FIN    | OK en 2s
+2026-11-22 12:48:22 | orquestador          | FIN    | OK
+2026-11-22 12:48:22 | orquestador          | INICIO | pid 12502 usuario cosa
+2026-11-22 12:48:22 | monitoreo            | ERROR  | script sin permiso de ejecución
+2026-11-22 12:48:22 | orquestador          | FIN    | FALLO en: monitoreo
+
+### código de salida: 0

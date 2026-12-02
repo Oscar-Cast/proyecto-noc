@@ -1,0 +1,18 @@
+### P01 - Información del sistema
+### 2026-11-22 12:48:01 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ cat /etc/os-release; bash --version | head -1; docker --version
+
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)
+Docker version 26.1.5+dfsg1, build a72d7cd
+
+### código de salida: 0

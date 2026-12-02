@@ -1,0 +1,11 @@
+### P18 - Orquestador con script no ejecutable
+### 2026-11-22 12:48:22 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ chmod -x monitoreo.sh; ./orquestador.sh -m; r=$?; chmod +x monitoreo.sh; exit $r
+
+
+================  RESUMEN  ================
+ Exitosas: ninguna
+ Fallidas: monitoreo
+ Bitácoras: /home/cosa/proyecto_final/operaciones.log | /home/cosa/proyecto_final/auditoria.log
+
+### código de salida: 1

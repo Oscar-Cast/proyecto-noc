@@ -1,0 +1,49 @@
+### P20 - Syslog (journalctl)
+### 2026-11-22 12:48:22 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ journalctl -t despliegue_noc -t monitoreo -t analisis_logs -t respaldo -t auditoria_seguridad -t orquestador_noc --since today --no-pager | tail -n 40
+
+Hint: You are currently not seeing messages from other users and the system.
+      Users in groups 'adm', 'systemd-journal' can see all messages.
+      Pass -q to turn off this notice.
+Nov 22 12:48:18 coa-hv01 orquestador_noc[11592]: FIN de monitoreo: OK (0s)
+Nov 22 12:48:18 coa-hv01 orquestador_noc[11597]: INICIO de analisis_logs (/home/cosa/proyecto_final/analisis_logs.sh )
+Nov 22 12:48:18 coa-hv01 analisis_logs[11608]: Inicio del análisis de logs
+Nov 22 12:48:18 coa-hv01 analisis_logs[11613]: Copiando access.log desde el Bastion noc@localhost:2222
+Nov 22 12:48:18 coa-hv01 analisis_logs[11624]: access.log copiado vía scp a /home/cosa/proyecto_final/logs/access_2026-11-22_124818.log (223 líneas)
+Nov 22 12:48:18 coa-hv01 analisis_logs[11628]: Timestamps normalizados con sed (formato AAAA-MM-DD HH:MM:SS)
+Nov 22 12:48:18 coa-hv01 analisis_logs[11636]: BRE: 112 errores 4xx y 0 errores 5xx
+Nov 22 12:48:19 coa-hv01 analisis_logs[11673]: ERE: 2 IPs con fuerza bruta en /login, 8 accesos a /admin, 5 IPs externas, 10 firmas de ataque
+Nov 22 12:48:19 coa-hv01 analisis_logs[11676]: Actividad sospechosa detectada en el portal web (revisar reporte)
+Nov 22 12:48:19 coa-hv01 analisis_logs[11701]: Estadísticas generadas con awk
+Nov 22 12:48:19 coa-hv01 analisis_logs[11723]: Reporte exportado a /home/cosa/proyecto_final/reportes/reporte_logs_2026-11-22.txt
+Nov 22 12:48:19 coa-hv01 analisis_logs[11727]: Fin del análisis de logs
+Nov 22 12:48:19 coa-hv01 orquestador_noc[11731]: FIN de analisis_logs: OK (1s)
+Nov 22 12:48:19 coa-hv01 orquestador_noc[11736]: INICIO de respaldo (/home/cosa/proyecto_final/respaldo_versionado.sh )
+Nov 22 12:48:19 coa-hv01 respaldo[11754]: Inicio del respaldo versionado
+Nov 22 12:48:19 coa-hv01 respaldo[11762]: Paso 1: Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+Nov 22 12:48:19 coa-hv01 respaldo[11780]: Paso 2: Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124819) con 5 archivos y sus sha256
+Nov 22 12:48:19 coa-hv01 respaldo[11794]: Paso 3: Archivos copiados al host local con scp (36K)
+Nov 22 12:48:20 coa-hv01 respaldo[11801]: Paso 4: Integridad de la transferencia verificada: sha256 local == sha256 remoto
+Nov 22 12:48:20 coa-hv01 respaldo[11806]: Paso 5: Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+Nov 22 12:48:20 coa-hv01 respaldo[11816]: Paso 6: diff -rq: sin cambios respecto al respaldo anterior (o primer respaldo)
+Nov 22 12:48:20 coa-hv01 respaldo[11826]: Paso 7: Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+Nov 22 12:48:20 coa-hv01 respaldo[11845]: Paso 8: Commit ae9fd52 registrado ('Respaldo 2026-11-22 12:48:20') con etiqueta respaldo-20261122124819
+Nov 22 12:48:20 coa-hv01 respaldo[11850]: Paso 9: Respaldo finalizado correctamente
+Nov 22 12:48:20 coa-hv01 respaldo[11857]: Fin del respaldo versionado
+Nov 22 12:48:20 coa-hv01 orquestador_noc[11866]: FIN de respaldo: OK (1s)
+Nov 22 12:48:20 coa-hv01 orquestador_noc[11871]: INICIO de auditoria_seguridad (/home/cosa/proyecto_final/auditoria_seguridad.sh )
+Nov 22 12:48:20 coa-hv01 auditoria_seguridad[11886]: Inicio de la auditoría de seguridad: todos los usuarios (46)
+Nov 22 12:48:20 coa-hv01 auditoria_seguridad[11894]: Referencias preparadas (UIDs duplicados: )
+Nov 22 12:48:21 coa-hv01 auditoria_seguridad[12401]: Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+Nov 22 12:48:21 coa-hv01 auditoria_seguridad[12416]: Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+Nov 22 12:48:22 coa-hv01 auditoria_seguridad[12463]: Volumen de archivos revisado vía Bastion (/config/archivos)
+Nov 22 12:48:22 coa-hv01 auditoria_seguridad[12468]: Se encontraron 2 elementos con permisos 777
+Nov 22 12:48:22 coa-hv01 auditoria_seguridad[12479]: Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_124820.txt
+Nov 22 12:48:22 coa-hv01 auditoria_seguridad[12483]: Fin de la auditoría de seguridad: todos los usuarios (46)
+Nov 22 12:48:22 coa-hv01 orquestador_noc[12487]: FIN de auditoria_seguridad: OK (2s)
+Nov 22 12:48:22 coa-hv01 orquestador_noc[12492]: ===== Orquestador terminó correctamente =====
+Nov 22 12:48:22 coa-hv01 orquestador_noc[12508]: ===== Orquestador iniciado (opciones: m=1 l=0 r=0 a=0 c=0) =====
+Nov 22 12:48:22 coa-hv01 orquestador_noc[12515]: monitoreo: /home/cosa/proyecto_final/monitoreo.sh no es ejecutable (chmod +x)
+Nov 22 12:48:22 coa-hv01 orquestador_noc[12520]: ===== Orquestador terminó con fallos: monitoreo =====
+
+### código de salida: 0

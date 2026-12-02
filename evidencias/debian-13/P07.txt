@@ -1,0 +1,10 @@
+### P07 - Generar tráfico de prueba
+### 2026-11-22 12:48:07 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./utilidades/generar_trafico.sh 150
+
+Generando 150 peticiones normales...
+Simulando fuerza bruta contra /login (2 IPs)...
+Simulando accesos a /admin y firmas de ataque...
+Listo. Revisa el log con: ./analisis_logs.sh
+
+### código de salida: 0

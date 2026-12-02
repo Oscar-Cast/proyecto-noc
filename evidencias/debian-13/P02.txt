@@ -1,0 +1,29 @@
+### P02 - Despliegue (1.ª ejecución)
+### 2026-11-22 12:48:01 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./desplegar_entorno.sh
+
+[INFO] ===== Inicio del despliegue del entorno NOC =====
+[INFO] Dependencias del host verificadas
+[INFO] Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+[INFO] La red red-segura ya existe (sin cambios)
+[INFO] El volumen volumen_web ya existe (sin cambios)
+[INFO] El volumen volumen_archivos ya existe (sin cambios)
+[INFO] Contenedor servidor-ssh ya está en ejecución (sin cambios)
+[INFO] Contenedor servidor-web ya está en ejecución (sin cambios)
+[INFO] Contenedor servidor-archivos ya está en ejecución (sin cambios)
+[INFO] SSH disponible en localhost:2222 (intento 1)
+[INFO] SSH disponible en localhost:2223 (intento 1)
+[INFO] Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+[INFO] La autenticación por clave con el Bastion ya funciona (sin cambios)
+[INFO] Verificación: servidor-ssh en ejecución
+[INFO] Verificación: servidor-web en ejecución
+[INFO] Verificación: servidor-archivos en ejecución
+[INFO] Verificación: portal web responde HTTP 200 en el puerto 8080
+[INFO] Verificación: volúmenes compartidos visibles desde el Bastion
+[NOTICE] ===== Entorno NOC operativo =====
+
+  Bastion : ssh -i /home/cosa/.ssh/noc_bastion -p 2222 noc@localhost
+  Portal  : http://localhost:8080/
+  Archivos: ssh -p 2223 archivos@localhost
+
+### código de salida: 0

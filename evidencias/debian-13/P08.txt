@@ -1,0 +1,24 @@
+### P08 - Monitoreo
+### 2026-11-22 12:48:11 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./monitoreo.sh
+
+===============================================================
+ REPORTE DE MONITOREO - coa-hv01 - 2026-11-22 12:48:11
+===============================================================
+ Recurso    Valor                              Umbral
+ CPU        8.9% (4 CPUs)                      -
+ Carga      0.38 / 0.20 / 0.19                 > 2.0
+ Memoria    1433/5020 MiB (28.5%)              > 85%
+ Disco /    11G/19G (60%, libre 7.1G)          > 80%
+---------------------------------------------------------------
+ ESTADO: OK
+---------------------------------------------------------------
+ Top 5 procesos por CPU (ps -eo):
+       PID USER     COMMAND         %CPU %MEM
+      9773 root     docker-proxy     9.5  0.1
+      4182 root     containerd-shim  5.2  0.4
+     10204 cosa     bash             3.5  0.0
+      2365 cosa     gnome-shell      1.9  8.2
+      9790 root     containerd-shim  1.6  0.4
+
+### código de salida: 0

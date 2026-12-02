@@ -1,0 +1,153 @@
+### P17 - Orquestador -t
+### 2026-11-22 12:48:18 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./orquestador.sh -t
+
+
+################  MONITOREO  ################
+===============================================================
+ REPORTE DE MONITOREO - coa-hv01 - 2026-11-22 12:48:18
+===============================================================
+ Recurso    Valor                              Umbral
+ CPU        8.5% (4 CPUs)                      -
+ Carga      0.75 / 0.28 / 0.21                 > 2.0
+ Memoria    1440/5020 MiB (28.7%)              > 85%
+ Disco /    11G/19G (60%, libre 7.1G)          > 80%
+---------------------------------------------------------------
+ ESTADO: OK
+---------------------------------------------------------------
+ Top 5 procesos por CPU (ps -eo):
+       PID USER     COMMAND         %CPU %MEM
+      4182 root     containerd-shim  5.2  0.4
+      9773 root     docker-proxy     5.1  0.1
+     11530 cosa     bash             3.5  0.0
+      2365 cosa     gnome-shell      1.9  8.2
+      1104 root     tailscaled       1.2  0.9
+
+################  ANALISIS_LOGS  ################
+======================================================================
+ REPORTE DE ANÁLISIS DE LOGS - PORTAL WEB
+ Generado : 2026-11-22 12:48:19   Host: coa-hv01
+ Origen   : /home/cosa/proyecto_final/logs/access_2026-11-22_124818.log
+======================================================================
+RESUMEN
+  Periodo analizado     : 2026-11-22 12:48:02  ->  2026-11-22 12:48:14
+  Total de peticiones   : 223
+  Bytes transmitidos    : 60008 (0.06 MiB)
+  IPs únicas            : 10
+
+PETICIONES POR CÓDIGO HTTP
+  200         111  ( 49.8 %)
+  400           2  (  0.9 %)
+  401          42  ( 18.8 %)
+  403           8  (  3.6 %)
+  404          60  ( 26.9 %)
+
+TOP 5 IPs
+  1. 45.33.32.156             34
+  2. 89.248.165.12            33
+  3. 10.10.1.15               30
+  4. 192.168.1.33             26
+  5. 10.10.2.40               24
+
+TOP 5 RUTAS
+  1. /login                               60
+  2. /                                    28
+  3. /api/clientes                        27
+  4. /api/estado                          21
+  5. /favicon.ico                         18
+
+----------------------------------------------------------------------
+ERRORES (BRE)   4xx: 112   5xx: 0
+  Últimos 10 errores:
+   2026-11-22 12:48:14 10.10.1.15      401 POST /login HTTP/1.1
+   2026-11-22 12:48:14 187.190.5.66    403 GET /admin HTTP/1.1
+   2026-11-22 12:48:14 187.190.5.66    403 GET /admin/usuarios HTTP/1.1
+   2026-11-22 12:48:14 187.190.5.66    403 GET /admin/config?debug=1 HTTP/1.1
+   2026-11-22 12:48:14 10.10.2.40      403 GET /admin HTTP/1.1
+   2026-11-22 12:48:14 172.18.0.1      400 GET /../../etc/passwd HTTP/1.1
+   2026-11-22 12:48:14 89.248.165.12   404 GET /.env HTTP/1.1
+   2026-11-22 12:48:14 89.248.165.12   404 GET /wp-login.php HTTP/1.1
+   2026-11-22 12:48:14 89.248.165.12   404 GET /.git/config HTTP/1.1
+   2026-11-22 12:48:14 89.248.165.12   404 GET /phpmyadmin/ HTTP/1.1
+
+PATRONES SOSPECHOSOS (ERE)
+ * Posible fuerza bruta: >= 5 respuestas 401 en /login (IP  intentos)
+    45.33.32.156 24
+    89.248.165.12 14
+ * Accesos a /admin (IP  código  petición) - primeros 15
+    187.190.5.66 403 GET /admin HTTP/1.1
+    187.190.5.66 403 GET /admin/usuarios HTTP/1.1
+    187.190.5.66 403 GET /admin/config?debug=1 HTTP/1.1
+    10.10.2.40 403 GET /admin HTTP/1.1
+    187.190.5.66 403 GET /admin HTTP/1.1
+    187.190.5.66 403 GET /admin/usuarios HTTP/1.1
+    187.190.5.66 403 GET /admin/config?debug=1 HTTP/1.1
+    10.10.2.40 403 GET /admin HTTP/1.1
+ * IPs fuera de la red corporativa (ERE: ^(10\.10\.[0-9]{1,3}\.[0-9]{1,3}|192\.168\.1\.[0-9]{1,3})$)
+    172.18.0.1
+    187.190.5.66
+    201.141.22.7
+    45.33.32.156
+    89.248.165.12
+ * Firmas de ataque (traversal, .env, wp-login, inyección...)
+    172.18.0.1 GET /../../etc/passwd HTTP/1.1
+    89.248.165.12 GET /.env HTTP/1.1
+    89.248.165.12 GET /wp-login.php HTTP/1.1
+    89.248.165.12 GET /.git/config HTTP/1.1
+    89.248.165.12 GET /phpmyadmin/ HTTP/1.1
+    172.18.0.1 GET /../../etc/passwd HTTP/1.1
+    89.248.165.12 GET /.env HTTP/1.1
+    89.248.165.12 GET /wp-login.php HTTP/1.1
+    89.248.165.12 GET /.git/config HTTP/1.1
+    89.248.165.12 GET /phpmyadmin/ HTTP/1.1
+======================================================================
+
+################  RESPALDO  ################
+Respaldo versionado 2026-11-22_124819
+  [01] Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+  [02] Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124819) con 5 archivos y sus sha256
+  [03] Archivos copiados al host local con scp (36K)
+  [04] Integridad de la transferencia verificada: sha256 local == sha256 remoto
+  [05] Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+  [06] diff -rq: sin cambios respecto al respaldo anterior (o primer respaldo)
+  [07] Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+  [08] Commit ae9fd52 registrado ('Respaldo 2026-11-22 12:48:20') con etiqueta respaldo-20261122124819
+  [09] Respaldo finalizado correctamente
+
+Últimos respaldos:
+  ae9fd52 (HEAD -> master, tag: respaldo-20261122124819) Respaldo 2026-11-22 12:48:20
+  9012d38 (tag: respaldo-20261122124814) Respaldo 2026-11-22 12:48:15
+  c48c8db (tag: respaldo-20261122124812) Respaldo 2026-11-22 12:48:13
+Auditoría del respaldo: /home/cosa/proyecto_final/reportes/auditoria_respaldo_2026-11-22_124819.txt
+
+################  AUDITORIA_SEGURIDAD  ################
+======================================================================
+ AUDITORÍA DE SEGURIDAD - coa-hv01 - 2026-11-22 12:48:22
+ Alcance: todos los usuarios (46)   |   Volumen de archivos revisado: sí
+======================================================================
+USUARIOS AUDITADOS: 46  (root: 1, sistema: 41, regular: 4)
+Usuarios con alguna anomalía: 14
+
+ANOMALÍAS POR TIPO
+  grupos_secundarios_vacios    2
+  home_inexistente             12
+
+DETALLE (root y regulares con anomalías)
+  USUARIO            UID    TIPO     ANOMALÍAS
+  ana_test           1001   regular  grupos_secundarios_vacios
+  oscar_prueba       1002   regular  grupos_secundarios_vacios
+
+ARCHIVOS / DIRECTORIOS CON PERMISOS 777
+  [host] -rwxrwxrwx /home/cosa/cosa.txt (cosa)
+  [volumen_archivos] -rwxrwxrwx /config/archivos/contratos/contrato_2026.txt (noc)
+
+CSV usuarios : /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124820.csv
+CSV permisos : /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124820.csv
+======================================================================
+
+================  RESUMEN  ================
+ Exitosas: monitoreo analisis_logs respaldo auditoria_seguridad
+ Fallidas: ninguna
+ Bitácoras: /home/cosa/proyecto_final/operaciones.log | /home/cosa/proyecto_final/auditoria.log
+
+### código de salida: 0

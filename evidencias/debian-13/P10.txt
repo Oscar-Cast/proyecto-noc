@@ -1,0 +1,74 @@
+### P10 - Análisis de logs
+### 2026-11-22 12:48:12 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./analisis_logs.sh
+
+======================================================================
+ REPORTE DE ANÁLISIS DE LOGS - PORTAL WEB
+ Generado : 2026-11-22 12:48:12   Host: coa-hv01
+ Origen   : /home/cosa/proyecto_final/logs/access_2026-11-22_124812.log
+======================================================================
+RESUMEN
+  Periodo analizado     : 2026-11-22 12:48:02  ->  2026-11-22 12:48:11
+  Total de peticiones   : 183
+  Bytes transmitidos    : 49897 (0.05 MiB)
+  IPs únicas            : 10
+
+PETICIONES POR CÓDIGO HTTP
+  200         104  ( 56.8 %)
+  400           1  (  0.5 %)
+  401          21  ( 11.5 %)
+  403           4  (  2.2 %)
+  404          53  ( 29.0 %)
+
+TOP 5 IPs
+  1. 192.168.1.33             26
+  2. 10.10.1.15               23
+  3. 192.168.1.10             22
+  4. 45.33.32.156             22
+  5. 89.248.165.12            22
+
+TOP 5 RUTAS
+  1. /login                               39
+  2. /                                    27
+  3. /api/clientes                        25
+  4. /api/estado                          21
+  5. /favicon.ico                         18
+
+----------------------------------------------------------------------
+ERRORES (BRE)   4xx: 79   5xx: 0
+  Últimos 10 errores:
+   2026-11-22 12:48:11 10.10.1.15      401 POST /login HTTP/1.1
+   2026-11-22 12:48:11 187.190.5.66    403 GET /admin HTTP/1.1
+   2026-11-22 12:48:11 187.190.5.66    403 GET /admin/usuarios HTTP/1.1
+   2026-11-22 12:48:11 187.190.5.66    403 GET /admin/config?debug=1 HTTP/1.1
+   2026-11-22 12:48:11 10.10.2.40      403 GET /admin HTTP/1.1
+   2026-11-22 12:48:11 172.18.0.1      400 GET /../../etc/passwd HTTP/1.1
+   2026-11-22 12:48:11 89.248.165.12   404 GET /.env HTTP/1.1
+   2026-11-22 12:48:11 89.248.165.12   404 GET /wp-login.php HTTP/1.1
+   2026-11-22 12:48:11 89.248.165.12   404 GET /.git/config HTTP/1.1
+   2026-11-22 12:48:11 89.248.165.12   404 GET /phpmyadmin/ HTTP/1.1
+
+PATRONES SOSPECHOSOS (ERE)
+ * Posible fuerza bruta: >= 5 respuestas 401 en /login (IP  intentos)
+    45.33.32.156 12
+    89.248.165.12 7
+ * Accesos a /admin (IP  código  petición) - primeros 15
+    187.190.5.66 403 GET /admin HTTP/1.1
+    187.190.5.66 403 GET /admin/usuarios HTTP/1.1
+    187.190.5.66 403 GET /admin/config?debug=1 HTTP/1.1
+    10.10.2.40 403 GET /admin HTTP/1.1
+ * IPs fuera de la red corporativa (ERE: ^(10\.10\.[0-9]{1,3}\.[0-9]{1,3}|192\.168\.1\.[0-9]{1,3})$)
+    172.18.0.1
+    187.190.5.66
+    201.141.22.7
+    45.33.32.156
+    89.248.165.12
+ * Firmas de ataque (traversal, .env, wp-login, inyección...)
+    172.18.0.1 GET /../../etc/passwd HTTP/1.1
+    89.248.165.12 GET /.env HTTP/1.1
+    89.248.165.12 GET /wp-login.php HTTP/1.1
+    89.248.165.12 GET /.git/config HTTP/1.1
+    89.248.165.12 GET /phpmyadmin/ HTTP/1.1
+======================================================================
+
+### código de salida: 0

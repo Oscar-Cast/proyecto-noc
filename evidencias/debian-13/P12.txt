@@ -1,0 +1,23 @@
+### P12 - Respaldo versionado (2) + historial
+### 2026-11-22 12:48:13 | Debian GNU/Linux 13 (trixie) | 6.12.111+deb13-amd64
+$ ./utilidades/generar_trafico.sh 10 >/dev/null; ./respaldo_versionado.sh; git -C $HOME/proyecto_final/respaldos log --oneline --decorate
+
+Respaldo versionado 2026-11-22_124814
+  [01] Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+  [02] Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124814) con 5 archivos y sus sha256
+  [03] Archivos copiados al host local con scp (36K)
+  [04] Integridad de la transferencia verificada: sha256 local == sha256 remoto
+  [05] Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+  [06] diff -rq: 1 archivo(s) cambiaron desde el respaldo anterior
+  [07] Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+  [08] Commit 9012d38 registrado ('Respaldo 2026-11-22 12:48:15') con etiqueta respaldo-20261122124814
+  [09] Respaldo finalizado correctamente
+
+Últimos respaldos:
+  9012d38 (HEAD -> master, tag: respaldo-20261122124814) Respaldo 2026-11-22 12:48:15
+  c48c8db (tag: respaldo-20261122124812) Respaldo 2026-11-22 12:48:13
+Auditoría del respaldo: /home/cosa/proyecto_final/reportes/auditoria_respaldo_2026-11-22_124814.txt
+9012d38 (HEAD -> master, tag: respaldo-20261122124814) Respaldo 2026-11-22 12:48:15
+c48c8db (tag: respaldo-20261122124812) Respaldo 2026-11-22 12:48:13
+
+### código de salida: 0
