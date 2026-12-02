@@ -1,0 +1,321 @@
+2026-11-22 12:28:50 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:28:50 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:28:51 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:28:51 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:28:51 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:28:51 | desplegar_entorno | Volumen volumen_archivos creado
+2026-11-22 12:28:52 | desplegar_entorno | Contenedor servidor-ssh estaba detenido: iniciado con docker start
+2026-11-22 12:28:54 | desplegar_entorno | Contenedor servidor-web estaba detenido: iniciado con docker start
+2026-11-22 12:28:58 | desplegar_entorno | Contenedor servidor-archivos creado con docker run
+2026-11-22 12:28:59 | desplegar_entorno | SSH disponible en localhost:2222 (intento 1)
+2026-11-22 12:29:01 | desplegar_entorno | SSH disponible en localhost:2223 (intento 2)
+2026-11-22 12:29:01 | desplegar_entorno | Par de claves ed25519 generado en /home/cosa/.ssh/noc_bastion
+2026-11-22 12:29:01 | desplegar_entorno | Copiando clave pública al Bastion con ssh-copy-id
+2026-11-22 12:29:01 | desplegar_entorno | ERROR código=1 línea=261 comando='SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" > /dev/null 2>&1'
+2026-11-22 12:29:01 | desplegar_entorno | El despliegue NO quedó operativo
+2026-11-22 12:29:02 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:29:02 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:29:02 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:29:02 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:29:02 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:29:02 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:29:02 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:29:02 | desplegar_entorno | Contenedor servidor-web ya está en ejecución (sin cambios)
+2026-11-22 12:29:02 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:29:21 | desplegar_entorno | SSH disponible en localhost:2222 (intento 10)
+2026-11-22 12:29:21 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:29:21 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:29:21 | desplegar_entorno | Copiando clave pública al Bastion con ssh-copy-id
+2026-11-22 12:29:21 | desplegar_entorno | ERROR código=1 línea=261 comando='SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" > /dev/null 2>&1'
+2026-11-22 12:29:21 | desplegar_entorno | El despliegue NO quedó operativo
+2026-11-22 12:29:21 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:29:21 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:29:22 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:29:22 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:29:22 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:29:22 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:29:22 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:29:22 | desplegar_entorno | Contenedor servidor-web ya está en ejecución (sin cambios)
+2026-11-22 12:29:22 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:29:42 | desplegar_entorno | SSH disponible en localhost:2222 (intento 11)
+2026-11-22 12:29:42 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:29:42 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:29:43 | desplegar_entorno | Copiando clave pública al Bastion con ssh-copy-id
+2026-11-22 12:29:43 | desplegar_entorno | ERROR código=1 línea=261 comando='SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" > /dev/null 2>&1'
+2026-11-22 12:29:43 | desplegar_entorno | El despliegue NO quedó operativo
+2026-11-22 12:29:44 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:29:44 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:29:44 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:29:44 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:29:44 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:29:44 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:29:44 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:29:45 | desplegar_entorno | Contenedor servidor-web estaba detenido: iniciado con docker start
+2026-11-22 12:29:45 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:30:03 | desplegar_entorno | SSH disponible en localhost:2222 (intento 10)
+2026-11-22 12:30:03 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:30:03 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:30:04 | desplegar_entorno | Copiando clave pública al Bastion con ssh-copy-id
+2026-11-22 12:30:04 | desplegar_entorno | ERROR código=1 línea=261 comando='SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" > /dev/null 2>&1'
+2026-11-22 12:30:04 | desplegar_entorno | El despliegue NO quedó operativo
+2026-11-22 12:30:08 | monitoreo | Inicio del monitoreo (umbrales: disco>80% mem>85% carga>2.0)
+2026-11-22 12:30:08 | monitoreo | CPU capturada: uso=6.2% carga=0.34/0.50/0.26 núcleos=4
+2026-11-22 12:30:08 | monitoreo | Memoria capturada: 1336/5020 MiB (26.6%)
+2026-11-22 12:30:08 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:30:08 | monitoreo | Todas las métricas dentro de los umbrales
+2026-11-22 12:30:08 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_123008.txt
+2026-11-22 12:30:08 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:30:08 | monitoreo | Fin del monitoreo: estado=OK
+2026-11-22 12:30:08 | monitoreo | Inicio del monitoreo (umbrales: disco>1% mem>1% carga>0)
+2026-11-22 12:30:09 | monitoreo | CPU capturada: uso=8.7% carga=0.34/0.50/0.26 núcleos=4
+2026-11-22 12:30:09 | monitoreo | Memoria capturada: 1337/5020 MiB (26.6%)
+2026-11-22 12:30:09 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:30:09 | monitoreo | Umbrales superados: DISCO 60% > 1% MEMORIA 26.6% > 1% CARGA 0.34 > 0
+2026-11-22 12:30:09 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_123009.txt
+2026-11-22 12:30:09 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:30:09 | monitoreo | Alertas registradas en /home/cosa/proyecto_final/alertas.log
+2026-11-22 12:30:09 | monitoreo | Fin del monitoreo: estado=ALERTA
+2026-11-22 12:30:09 | analisis_logs | Inicio del análisis de logs
+2026-11-22 12:30:09 | analisis_logs | Copiando access.log desde el Bastion noc@localhost:2222
+2026-11-22 12:30:09 | analisis_logs | ERROR código=255 línea=80 comando='scp -q -i "$CLAVE_SSH" -P "$BASTION_PUERTO" -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile="$KNOWN_HOSTS_NOC" -o StrictHostKeyChecking=accept-new "${BASTION_USUARIO}@${BASTION_HOST}:${BASTION_DIR_WEB}/logs/access.log" "$LOG_ORIGEN"'
+2026-11-22 12:30:09 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:30:09 | respaldo_versionado | ERROR código=255 línea=88 comando='ssh "${SSH_OPTS[@]}" -p "$BASTION_PUERTO" "$DESTINO" true'
+2026-11-22 12:30:10 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:30:10 | respaldo_versionado | ERROR código=255 línea=88 comando='ssh "${SSH_OPTS[@]}" -p "$BASTION_PUERTO" "$DESTINO" true'
+2026-11-22 12:30:10 | auditoria_seguridad | Inicio de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:30:10 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:30:11 | auditoria_seguridad | Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+2026-11-22 12:30:11 | auditoria_seguridad | Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+2026-11-22 12:30:12 | auditoria_seguridad | No se pudo revisar el volumen de archivos (¿Bastion caído o sin clave SSH?)
+2026-11-22 12:30:12 | auditoria_seguridad | Se encontraron 1 elementos con permisos 777
+2026-11-22 12:30:12 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_123010.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_123010.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_123010.txt
+2026-11-22 12:30:12 | auditoria_seguridad | Fin de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:30:12 | auditoria_seguridad | Usuario 'cosa' validado con id y getent
+2026-11-22 12:30:12 | auditoria_seguridad | Inicio de la auditoría de seguridad: usuario 'cosa'
+2026-11-22 12:30:12 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:30:12 | auditoria_seguridad | No se pudo revisar el volumen de archivos (¿Bastion caído o sin clave SSH?)
+2026-11-22 12:30:12 | auditoria_seguridad | Se encontraron 1 elementos con permisos 777
+2026-11-22 12:30:12 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_123012.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_123012.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_123012.txt
+2026-11-22 12:30:12 | auditoria_seguridad | Fin de la auditoría de seguridad: usuario 'cosa'
+2026-11-22 12:30:12 | auditoria_seguridad | El usuario 'usuario_fantasma' no existe (id/getent sin resultado)
+2026-11-22 12:30:12 | orquestador | ===== Orquestador iniciado (opciones: m=1 l=1 r=1 a=1 c=0) =====
+2026-11-22 12:30:12 | orquestador | INICIO de monitoreo (/home/cosa/proyecto_final/monitoreo.sh )
+2026-11-22 12:30:13 | monitoreo | Inicio del monitoreo (umbrales: disco>80% mem>85% carga>2.0)
+2026-11-22 12:30:13 | monitoreo | CPU capturada: uso=2.1% carga=0.47/0.53/0.27 núcleos=4
+2026-11-22 12:30:13 | monitoreo | Memoria capturada: 1347/5020 MiB (26.8%)
+2026-11-22 12:30:13 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:30:13 | monitoreo | Todas las métricas dentro de los umbrales
+2026-11-22 12:30:13 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_123013.txt
+2026-11-22 12:30:13 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:30:13 | monitoreo | Fin del monitoreo: estado=OK
+2026-11-22 12:30:13 | orquestador | FIN de monitoreo: OK (1s)
+2026-11-22 12:30:13 | orquestador | INICIO de analisis_logs (/home/cosa/proyecto_final/analisis_logs.sh )
+2026-11-22 12:30:13 | analisis_logs | Inicio del análisis de logs
+2026-11-22 12:30:13 | analisis_logs | Copiando access.log desde el Bastion noc@localhost:2222
+2026-11-22 12:30:13 | analisis_logs | ERROR código=255 línea=80 comando='scp -q -i "$CLAVE_SSH" -P "$BASTION_PUERTO" -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile="$KNOWN_HOSTS_NOC" -o StrictHostKeyChecking=accept-new "${BASTION_USUARIO}@${BASTION_HOST}:${BASTION_DIR_WEB}/logs/access.log" "$LOG_ORIGEN"'
+2026-11-22 12:30:13 | orquestador | FIN de analisis_logs: FALLÓ con código 1 (0s)
+2026-11-22 12:30:13 | orquestador | INICIO de respaldo (/home/cosa/proyecto_final/respaldo_versionado.sh )
+2026-11-22 12:30:13 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:30:13 | respaldo_versionado | ERROR código=255 línea=88 comando='ssh "${SSH_OPTS[@]}" -p "$BASTION_PUERTO" "$DESTINO" true'
+2026-11-22 12:30:13 | orquestador | FIN de respaldo: FALLÓ con código 1 (0s)
+2026-11-22 12:30:13 | orquestador | INICIO de auditoria_seguridad (/home/cosa/proyecto_final/auditoria_seguridad.sh )
+2026-11-22 12:30:13 | auditoria_seguridad | Inicio de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:30:13 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:30:14 | auditoria_seguridad | Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+2026-11-22 12:30:15 | auditoria_seguridad | Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+2026-11-22 12:30:15 | auditoria_seguridad | No se pudo revisar el volumen de archivos (¿Bastion caído o sin clave SSH?)
+2026-11-22 12:30:15 | auditoria_seguridad | Se encontraron 1 elementos con permisos 777
+2026-11-22 12:30:15 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_123013.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_123013.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_123013.txt
+2026-11-22 12:30:15 | auditoria_seguridad | Fin de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:30:15 | orquestador | FIN de auditoria_seguridad: OK (2s)
+2026-11-22 12:30:15 | orquestador | ===== Orquestador terminó con fallos: analisis_logs respaldo =====
+2026-11-22 12:30:15 | orquestador | ===== Orquestador iniciado (opciones: m=1 l=0 r=0 a=0 c=0) =====
+2026-11-22 12:30:15 | orquestador | monitoreo: /home/cosa/proyecto_final/monitoreo.sh no es ejecutable (chmod +x)
+2026-11-22 12:30:15 | orquestador | ===== Orquestador terminó con fallos: monitoreo =====
+2026-11-22 12:36:16 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:36:16 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:36:17 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:36:17 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:36:17 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:36:17 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:36:18 | desplegar_entorno | Contenedor servidor-ssh creado con docker run
+2026-11-22 12:36:19 | desplegar_entorno | Contenedor servidor-web creado con docker run
+2026-11-22 12:36:19 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:36:21 | desplegar_entorno | SSH disponible en localhost:2222 (intento 2)
+2026-11-22 12:36:21 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:36:21 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:36:21 | desplegar_entorno | Copiando clave pública al Bastion con ssh-copy-id
+2026-11-22 12:36:22 | desplegar_entorno | ERROR código=1 línea=261 comando='SSHPASS="$BASTION_PASSWORD" sshpass -e ssh-copy-id "${copy_args[@]}" > /dev/null 2>&1'
+2026-11-22 12:36:22 | desplegar_entorno | El despliegue NO quedó operativo
+2026-11-22 12:48:01 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:48:01 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:48:01 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:48:01 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:48:01 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:48:01 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:48:02 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:48:02 | desplegar_entorno | Contenedor servidor-web ya está en ejecución (sin cambios)
+2026-11-22 12:48:02 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:48:02 | desplegar_entorno | SSH disponible en localhost:2222 (intento 1)
+2026-11-22 12:48:02 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:48:02 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:48:02 | desplegar_entorno | La autenticación por clave con el Bastion ya funciona (sin cambios)
+2026-11-22 12:48:02 | desplegar_entorno | Verificación: servidor-ssh en ejecución
+2026-11-22 12:48:02 | desplegar_entorno | Verificación: servidor-web en ejecución
+2026-11-22 12:48:02 | desplegar_entorno | Verificación: servidor-archivos en ejecución
+2026-11-22 12:48:02 | desplegar_entorno | Verificación: portal web responde HTTP 200 en el puerto 8080
+2026-11-22 12:48:03 | desplegar_entorno | Verificación: volúmenes compartidos visibles desde el Bastion
+2026-11-22 12:48:03 | desplegar_entorno | ===== Entorno NOC operativo =====
+2026-11-22 12:48:03 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:48:03 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:48:03 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:48:03 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | Contenedor servidor-web ya está en ejecución (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:48:03 | desplegar_entorno | SSH disponible en localhost:2222 (intento 1)
+2026-11-22 12:48:03 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:48:03 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:48:04 | desplegar_entorno | La autenticación por clave con el Bastion ya funciona (sin cambios)
+2026-11-22 12:48:04 | desplegar_entorno | Verificación: servidor-ssh en ejecución
+2026-11-22 12:48:04 | desplegar_entorno | Verificación: servidor-web en ejecución
+2026-11-22 12:48:04 | desplegar_entorno | Verificación: servidor-archivos en ejecución
+2026-11-22 12:48:04 | desplegar_entorno | Verificación: portal web responde HTTP 200 en el puerto 8080
+2026-11-22 12:48:04 | desplegar_entorno | Verificación: volúmenes compartidos visibles desde el Bastion
+2026-11-22 12:48:04 | desplegar_entorno | ===== Entorno NOC operativo =====
+2026-11-22 12:48:05 | desplegar_entorno | ===== Inicio del despliegue del entorno NOC =====
+2026-11-22 12:48:05 | desplegar_entorno | Dependencias del host verificadas
+2026-11-22 12:48:05 | desplegar_entorno | Motor de contenedores detectado: docker (Docker version 26.1.5+dfsg1, build a72d7cd)
+2026-11-22 12:48:05 | desplegar_entorno | La red red-segura ya existe (sin cambios)
+2026-11-22 12:48:05 | desplegar_entorno | El volumen volumen_web ya existe (sin cambios)
+2026-11-22 12:48:05 | desplegar_entorno | El volumen volumen_archivos ya existe (sin cambios)
+2026-11-22 12:48:05 | desplegar_entorno | Contenedor servidor-ssh ya está en ejecución (sin cambios)
+2026-11-22 12:48:06 | desplegar_entorno | Contenedor servidor-web estaba detenido: iniciado con docker start
+2026-11-22 12:48:06 | desplegar_entorno | Contenedor servidor-archivos ya está en ejecución (sin cambios)
+2026-11-22 12:48:06 | desplegar_entorno | SSH disponible en localhost:2222 (intento 1)
+2026-11-22 12:48:06 | desplegar_entorno | SSH disponible en localhost:2223 (intento 1)
+2026-11-22 12:48:06 | desplegar_entorno | Par de claves /home/cosa/.ssh/noc_bastion ya existe (se reutiliza)
+2026-11-22 12:48:07 | desplegar_entorno | La autenticación por clave con el Bastion ya funciona (sin cambios)
+2026-11-22 12:48:07 | desplegar_entorno | Verificación: servidor-ssh en ejecución
+2026-11-22 12:48:07 | desplegar_entorno | Verificación: servidor-web en ejecución
+2026-11-22 12:48:07 | desplegar_entorno | Verificación: servidor-archivos en ejecución
+2026-11-22 12:48:07 | desplegar_entorno | Verificación: portal web responde HTTP 200 en el puerto 8080
+2026-11-22 12:48:07 | desplegar_entorno | Verificación: volúmenes compartidos visibles desde el Bastion
+2026-11-22 12:48:07 | desplegar_entorno | ===== Entorno NOC operativo =====
+2026-11-22 12:48:11 | monitoreo | Inicio del monitoreo (umbrales: disco>80% mem>85% carga>2.0)
+2026-11-22 12:48:11 | monitoreo | CPU capturada: uso=8.9% carga=0.38/0.20/0.19 núcleos=4
+2026-11-22 12:48:11 | monitoreo | Memoria capturada: 1433/5020 MiB (28.5%)
+2026-11-22 12:48:11 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:48:11 | monitoreo | Todas las métricas dentro de los umbrales
+2026-11-22 12:48:11 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_124811.txt
+2026-11-22 12:48:11 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:48:11 | monitoreo | Fin del monitoreo: estado=OK
+2026-11-22 12:48:11 | monitoreo | Inicio del monitoreo (umbrales: disco>1% mem>1% carga>0)
+2026-11-22 12:48:12 | monitoreo | CPU capturada: uso=8.9% carga=0.38/0.20/0.19 núcleos=4
+2026-11-22 12:48:12 | monitoreo | Memoria capturada: 1439/5020 MiB (28.7%)
+2026-11-22 12:48:12 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:48:12 | monitoreo | Umbrales superados: DISCO 60% > 1% MEMORIA 28.7% > 1% CARGA 0.38 > 0
+2026-11-22 12:48:12 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_124812.txt
+2026-11-22 12:48:12 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:48:12 | monitoreo | Alertas registradas en /home/cosa/proyecto_final/alertas.log
+2026-11-22 12:48:12 | monitoreo | Fin del monitoreo: estado=ALERTA
+2026-11-22 12:48:12 | analisis_logs | Inicio del análisis de logs
+2026-11-22 12:48:12 | analisis_logs | Copiando access.log desde el Bastion noc@localhost:2222
+2026-11-22 12:48:12 | analisis_logs | access.log copiado vía scp a /home/cosa/proyecto_final/logs/access_2026-11-22_124812.log (183 líneas)
+2026-11-22 12:48:12 | analisis_logs | Timestamps normalizados con sed (formato AAAA-MM-DD HH:MM:SS)
+2026-11-22 12:48:12 | analisis_logs | BRE: 79 errores 4xx y 0 errores 5xx
+2026-11-22 12:48:12 | analisis_logs | ERE: 2 IPs con fuerza bruta en /login, 4 accesos a /admin, 5 IPs externas, 5 firmas de ataque
+2026-11-22 12:48:12 | analisis_logs | Actividad sospechosa detectada en el portal web (revisar reporte)
+2026-11-22 12:48:12 | analisis_logs | Estadísticas generadas con awk
+2026-11-22 12:48:12 | analisis_logs | Reporte exportado a /home/cosa/proyecto_final/reportes/reporte_logs_2026-11-22.txt
+2026-11-22 12:48:12 | analisis_logs | Fin del análisis de logs
+2026-11-22 12:48:12 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:48:13 | respaldo_versionado | Paso 1: Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+2026-11-22 12:48:13 | respaldo_versionado | Paso 2: Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124812) con 5 archivos y sus sha256
+2026-11-22 12:48:13 | respaldo_versionado | Paso 3: Archivos copiados al host local con scp (32K)
+2026-11-22 12:48:13 | respaldo_versionado | Paso 4: Integridad de la transferencia verificada: sha256 local == sha256 remoto
+2026-11-22 12:48:13 | respaldo_versionado | Paso 5: Repositorio Git inicializado en /home/cosa/proyecto_final/respaldos
+2026-11-22 12:48:13 | respaldo_versionado | Paso 6: diff -rq: sin cambios respecto al respaldo anterior (o primer respaldo)
+2026-11-22 12:48:13 | respaldo_versionado | Paso 7: Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+2026-11-22 12:48:13 | respaldo_versionado | Paso 8: Commit c48c8db registrado ('Respaldo 2026-11-22 12:48:13') con etiqueta respaldo-20261122124812
+2026-11-22 12:48:13 | respaldo_versionado | Paso 9: Respaldo finalizado correctamente
+2026-11-22 12:48:13 | respaldo_versionado | Fin del respaldo versionado
+2026-11-22 12:48:14 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:48:14 | respaldo_versionado | Paso 1: Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+2026-11-22 12:48:15 | respaldo_versionado | Paso 2: Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124814) con 5 archivos y sus sha256
+2026-11-22 12:48:15 | respaldo_versionado | Paso 3: Archivos copiados al host local con scp (36K)
+2026-11-22 12:48:15 | respaldo_versionado | Paso 4: Integridad de la transferencia verificada: sha256 local == sha256 remoto
+2026-11-22 12:48:15 | respaldo_versionado | Paso 5: Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+2026-11-22 12:48:15 | respaldo_versionado | Paso 6: diff -rq: 1 archivo(s) cambiaron desde el respaldo anterior
+2026-11-22 12:48:15 | respaldo_versionado | Paso 7: Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+2026-11-22 12:48:15 | respaldo_versionado | Paso 8: Commit 9012d38 registrado ('Respaldo 2026-11-22 12:48:15') con etiqueta respaldo-20261122124814
+2026-11-22 12:48:15 | respaldo_versionado | Paso 9: Respaldo finalizado correctamente
+2026-11-22 12:48:15 | respaldo_versionado | Fin del respaldo versionado
+2026-11-22 12:48:15 | auditoria_seguridad | Inicio de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:15 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:48:17 | auditoria_seguridad | Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+2026-11-22 12:48:17 | auditoria_seguridad | Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+2026-11-22 12:48:17 | auditoria_seguridad | Volumen de archivos revisado vía Bastion (/config/archivos)
+2026-11-22 12:48:17 | auditoria_seguridad | Se encontraron 2 elementos con permisos 777
+2026-11-22 12:48:17 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124815.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124815.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_124815.txt
+2026-11-22 12:48:17 | auditoria_seguridad | Fin de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:17 | auditoria_seguridad | Usuario 'cosa' validado con id y getent
+2026-11-22 12:48:17 | auditoria_seguridad | Inicio de la auditoría de seguridad: usuario 'cosa'
+2026-11-22 12:48:17 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:48:17 | auditoria_seguridad | Volumen de archivos revisado vía Bastion (/config/archivos)
+2026-11-22 12:48:17 | auditoria_seguridad | Se encontraron 2 elementos con permisos 777
+2026-11-22 12:48:17 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124817.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124817.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_124817.txt
+2026-11-22 12:48:18 | auditoria_seguridad | Fin de la auditoría de seguridad: usuario 'cosa'
+2026-11-22 12:48:18 | auditoria_seguridad | El usuario 'usuario_fantasma' no existe (id/getent sin resultado)
+2026-11-22 12:48:18 | orquestador | ===== Orquestador iniciado (opciones: m=1 l=1 r=1 a=1 c=0) =====
+2026-11-22 12:48:18 | orquestador | INICIO de monitoreo (/home/cosa/proyecto_final/monitoreo.sh )
+2026-11-22 12:48:18 | monitoreo | Inicio del monitoreo (umbrales: disco>80% mem>85% carga>2.0)
+2026-11-22 12:48:18 | monitoreo | CPU capturada: uso=8.5% carga=0.75/0.28/0.21 núcleos=4
+2026-11-22 12:48:18 | monitoreo | Memoria capturada: 1440/5020 MiB (28.7%)
+2026-11-22 12:48:18 | monitoreo | Disco / capturado: 11G/19G usado (60%)
+2026-11-22 12:48:18 | monitoreo | Todas las métricas dentro de los umbrales
+2026-11-22 12:48:18 | monitoreo | Reporte TXT generado: /home/cosa/proyecto_final/reportes/monitoreo_2026-11-22_124818.txt
+2026-11-22 12:48:18 | monitoreo | Fila agregada al CSV acumulativo: /home/cosa/proyecto_final/reportes/monitoreo.csv
+2026-11-22 12:48:18 | monitoreo | Fin del monitoreo: estado=OK
+2026-11-22 12:48:18 | orquestador | FIN de monitoreo: OK (0s)
+2026-11-22 12:48:18 | orquestador | INICIO de analisis_logs (/home/cosa/proyecto_final/analisis_logs.sh )
+2026-11-22 12:48:18 | analisis_logs | Inicio del análisis de logs
+2026-11-22 12:48:18 | analisis_logs | Copiando access.log desde el Bastion noc@localhost:2222
+2026-11-22 12:48:18 | analisis_logs | access.log copiado vía scp a /home/cosa/proyecto_final/logs/access_2026-11-22_124818.log (223 líneas)
+2026-11-22 12:48:18 | analisis_logs | Timestamps normalizados con sed (formato AAAA-MM-DD HH:MM:SS)
+2026-11-22 12:48:18 | analisis_logs | BRE: 112 errores 4xx y 0 errores 5xx
+2026-11-22 12:48:19 | analisis_logs | ERE: 2 IPs con fuerza bruta en /login, 8 accesos a /admin, 5 IPs externas, 10 firmas de ataque
+2026-11-22 12:48:19 | analisis_logs | Actividad sospechosa detectada en el portal web (revisar reporte)
+2026-11-22 12:48:19 | analisis_logs | Estadísticas generadas con awk
+2026-11-22 12:48:19 | analisis_logs | Reporte exportado a /home/cosa/proyecto_final/reportes/reporte_logs_2026-11-22.txt
+2026-11-22 12:48:19 | analisis_logs | Fin del análisis de logs
+2026-11-22 12:48:19 | orquestador | FIN de analisis_logs: OK (1s)
+2026-11-22 12:48:19 | orquestador | INICIO de respaldo (/home/cosa/proyecto_final/respaldo_versionado.sh )
+2026-11-22 12:48:19 | respaldo_versionado | Inicio del respaldo versionado
+2026-11-22 12:48:19 | respaldo_versionado | Paso 1: Conexión al Bastion noc@localhost:2222 con clave SSH verificada
+2026-11-22 12:48:19 | respaldo_versionado | Paso 2: Instantánea creada en el Bastion (/tmp/noc_respaldo_2026-11-22_124819) con 5 archivos y sus sha256
+2026-11-22 12:48:19 | respaldo_versionado | Paso 3: Archivos copiados al host local con scp (36K)
+2026-11-22 12:48:20 | respaldo_versionado | Paso 4: Integridad de la transferencia verificada: sha256 local == sha256 remoto
+2026-11-22 12:48:20 | respaldo_versionado | Paso 5: Repositorio Git existente en /home/cosa/proyecto_final/respaldos
+2026-11-22 12:48:20 | respaldo_versionado | Paso 6: diff -rq: sin cambios respecto al respaldo anterior (o primer respaldo)
+2026-11-22 12:48:20 | respaldo_versionado | Paso 7: Respaldo actualizado en el repositorio y verificado de nuevo con sha256sum -c
+2026-11-22 12:48:20 | respaldo_versionado | Paso 8: Commit ae9fd52 registrado ('Respaldo 2026-11-22 12:48:20') con etiqueta respaldo-20261122124819
+2026-11-22 12:48:20 | respaldo_versionado | Paso 9: Respaldo finalizado correctamente
+2026-11-22 12:48:20 | respaldo_versionado | Fin del respaldo versionado
+2026-11-22 12:48:20 | orquestador | FIN de respaldo: OK (1s)
+2026-11-22 12:48:20 | orquestador | INICIO de auditoria_seguridad (/home/cosa/proyecto_final/auditoria_seguridad.sh )
+2026-11-22 12:48:20 | auditoria_seguridad | Inicio de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:20 | auditoria_seguridad | Referencias preparadas (UIDs duplicados: )
+2026-11-22 12:48:21 | auditoria_seguridad | Usuario ana_test (uid 1001, regular): grupos_secundarios_vacios
+2026-11-22 12:48:21 | auditoria_seguridad | Usuario oscar_prueba (uid 1002, regular): grupos_secundarios_vacios
+2026-11-22 12:48:22 | auditoria_seguridad | Volumen de archivos revisado vía Bastion (/config/archivos)
+2026-11-22 12:48:22 | auditoria_seguridad | Se encontraron 2 elementos con permisos 777
+2026-11-22 12:48:22 | auditoria_seguridad | Reportes exportados: /home/cosa/proyecto_final/reportes/auditoria_usuarios_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_permisos777_2026-11-22_124820.csv, /home/cosa/proyecto_final/reportes/auditoria_seguridad_2026-11-22_124820.txt
+2026-11-22 12:48:22 | auditoria_seguridad | Fin de la auditoría de seguridad: todos los usuarios (46)
+2026-11-22 12:48:22 | orquestador | FIN de auditoria_seguridad: OK (2s)
+2026-11-22 12:48:22 | orquestador | ===== Orquestador terminó correctamente =====
+2026-11-22 12:48:22 | orquestador | ===== Orquestador iniciado (opciones: m=1 l=0 r=0 a=0 c=0) =====
+2026-11-22 12:48:22 | orquestador | monitoreo: /home/cosa/proyecto_final/monitoreo.sh no es ejecutable (chmod +x)
+2026-11-22 12:48:22 | orquestador | ===== Orquestador terminó con fallos: monitoreo =====
