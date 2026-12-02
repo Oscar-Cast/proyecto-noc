@@ -59,7 +59,7 @@ proyecto_final/
 │   └── preparar_video.sh     # deja la VM lista para grabar el video desde cero
 ├── datos_ejemplo/access.log  # log de ejemplo para probar el análisis sin contenedores
 ├── PRUEBAS.md                # reporte de pruebas (plantilla + evidencias)
-└── GUION_VIDEO.md            # guion sugerido para el video de 5–8 min
+└── GUION_VIDEO.md            # guion de grabación y narración del video (≈ 7:30 min)
 ```
 
 Datos generados en ejecución (ignorados por Git, ver `.gitignore`):
