@@ -231,7 +231,6 @@ chmod -x monitoreo.sh && ./orquestador.sh -m; echo "código: $?"; chmod +x monit
 git -C ~/proyecto_final/respaldos log --oneline --decorate
 ```
 
-El procedimiento completo y las evidencias están en [PRUEBAS.md](PRUEBAS.md).
 
 ## 9. Solución de problemas
 
